@@ -1,0 +1,34 @@
+```text
+MINUTES — AUBE RANGE MARKETING LAUNCH
+
+- Date: Today (meeting at 14:02).
+- Participants:
+  - Project Manager (speaker 1 – meeting chair)
+  - Marek (Manager – speaker 2)
+  - Léo (Marketing – speaker 3)
+  - Sofia (Designer – speaker 4)
+
+DECISIONS
+
+- The retail price of the AUBE bedside lamp is €79, instead of €89. Marek confirmed that the price remains profitable after checking the margins with Thomas.
+- The photo shoot is scheduled for 14 days from today, following the photographer's unavailability on the original date.
+- The advertising budget is set at €12,000 instead of €15,000, subject to approval by the Finance Department.
+
+ACTIONS
+
+| What | Who | By when |
+|------|-----|---------|
+| Confirm the new photo shoot date with the photographer. | Project Manager | As soon as possible |
+| Prepare and send the photo shoot brief. | Sofia | Within 1 week |
+| Redo the advertising budget breakdown for €12,000. | Léo | Within 4 days |
+| Obtain Finance Department approval for the €12,000 budget. | Marek | Within 8 days |
+| Send the influencer list with a cost estimate. | Léo | Within 8 days |
+| Deliver the photos for the launch visuals. | Sofia / Photographer | Within 3 weeks |
+
+OPEN ISSUES
+
+- Influencer collaboration has not been decided yet.
+- The team must decide whether to pay influencers or simply send them lamps.
+- The influencer decision will be made after the advertising budget receives Finance Department approval.
+- Final approval of the €12,000 advertising budget is still pending.
+```
